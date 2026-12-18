@@ -8,6 +8,9 @@
     "process.env.JEST_WORKER_ID": "undefined",
     "process.env.LOG_LEVEL": "undefined"
   },
+  "vars": {
+    "VITE_QQ_API_BASE": "/api/qq"
+  },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
